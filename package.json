@@ -1,0 +1,27 @@
+{
+  "name": "gd-music-mcp",
+  "version": "0.1.0",
+  "description": "MCP server：搜索/下载歌曲与网易云歌单（数据源 GD音乐台），支持多平台、内嵌封面歌词标签",
+  "type": "module",
+  "bin": {
+    "gd-music-mcp": "src/server.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/server.js",
+    "smoke": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "node-id3": "^0.2.9",
+    "zod": "^4.6.7"
+  },
+  "license": "MIT"
+}
